@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="G@8C7^{^|H$FYd%K$gN1" x="37" y="68"><statement name="HANDLER"><block type="basic_show_icon" id=";6}QfQ+@3#VCDE*b9KY!"><field name="i">IconNames.SmallHeart</field><next><block type="device_pause" id="0@Gw,G0EsHkjSv8++|2|"><value name="pause"><shadow type="timePicker" id="9(WP0nHyxc1K!fw--~KD"><field name="ms">100</field></shadow></value><next><block type="basic_show_icon" id="BNUwxdA-z1ylH+cLB{kD"><field name="i">IconNames.Heart</field><next><block type="device_pause" id="v01EG:s?v72I:G6+A[F/"><value name="pause"><shadow type="timePicker" id="-ORIndz7cALY{1?M(M]["><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="RCWD{|j{-9}czPo|aw^5"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></next></block></statement></block></xml>
